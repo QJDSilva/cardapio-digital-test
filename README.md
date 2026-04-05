@@ -8,8 +8,7 @@ Projeto desenvolvido com foco em testes de software (QA), utilizando um template
 
 Este projeto foi construído a partir de um template Bootstrap pronto, adaptado para integrar com uma API fake (JSON Server) e permitir a execução de testes automatizados com Playwright.
 
-A proposta é simular um cenário real onde um QA precisa validar o funcionamento de um sistema mesmo sem ter desenvolvido a aplicação desde o início.
-
+A proposta é simular um cenário real onde a ação é validar o funcionamento de um sistema
 ---
 
 ## Objetivo
