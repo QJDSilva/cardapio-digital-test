@@ -1,0 +1,10 @@
+{
+  "cardapio": [
+    { "id": 1, "nome": "Tasty Burger", "preco": 20 },
+    { "id": 2, "nome": "Delicious Burger", "preco": 20 },
+    { "id": 3, "nome": "Delicious Pasta", "preco": 18 },
+    { "id": 4, "nome": "French Fries", "preco": 10 }
+    
+  ]
+}
+
